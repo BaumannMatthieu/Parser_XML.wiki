@@ -1,6 +1,7 @@
 This is the XML file to parse
 
-`<repertoire>`
+`<repertoire>` 
+
 		`<code sexe="masculin" type="sdfsd">`
 			`<test attrib="sdfsd">I'm a string</test>`
 		`</code>`
@@ -15,6 +16,7 @@ This is the XML file to parse
 And the main file which parse this file
 
 `	Parser::Parser_XML parser;`
+
 	`parser.load_file("test.xml");`
 	
 	`std::cout << parser.getChild("code")->getNextChild()->getChild("tt")->getChild("test")->getData() << std::endl;`
